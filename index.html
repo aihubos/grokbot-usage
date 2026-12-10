@@ -1,0 +1,113 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>제레미의 그록봇 활용법</title>
+<meta name="description" content="봇마다 일이 하나. 지시는 채팅으로, 결정은 제레미가.">
+<meta property="og:title" content="제레미의 그록봇 활용법"><meta property="og:description" content="봇마다 일이 하나. 지시는 채팅으로, 결정은 제레미가."><meta property="og:image" content="assets/grokbot-flow.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--blue:#3182F6;--bg:#F2F4F6;--t:#191F28;--g:#8B95A1;--g2:#4E5968}
+*{box-sizing:border-box;margin:0}
+body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;background:var(--bg);color:var(--t);line-height:1.6;word-break:keep-all;-webkit-font-smoothing:antialiased}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.hero{background:#fff;padding:96px 0 80px}
+.tag{display:inline-block;background:#E8F3FF;color:var(--blue);font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;margin-bottom:20px}
+h1{font-size:clamp(40px,8vw,64px);line-height:1.2;font-weight:800;letter-spacing:-.03em}
+h1 em{color:var(--blue);font-style:normal}
+.sub{font-size:clamp(18px,3vw,22px);color:var(--g2);margin-top:20px}
+h2{font-size:clamp(30px,5.5vw,42px);line-height:1.3;font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
+h2 em{color:var(--blue);font-style:normal}
+.lead{color:var(--g);font-size:18px;margin-bottom:36px}
+.card{background:#fff;border-radius:24px;padding:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.sum{font-size:clamp(22px,4vw,30px);font-weight:700;line-height:1.5}
+.sum b{color:var(--blue)}
+.grp{margin-bottom:40px}
+.grp h3{font-size:24px;font-weight:800}
+.gs{color:var(--g);margin:2px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.bot{background:#fff;border-radius:20px;padding:22px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.bn{font-size:20px;font-weight:800}
+.br{color:var(--blue);font-weight:600;font-size:15px;margin-top:2px}
+.bot p{color:var(--g2);font-size:15px;margin-top:8px}
+.room{display:flex;gap:16px;align-items:flex-start}
+.room+.room{margin-top:14px}
+.ic{flex:none;width:44px;height:44px;border-radius:14px;background:#E8F3FF;color:var(--blue);display:grid;place-items:center;font-weight:800}
+.room h4{font-size:20px;font-weight:800}
+.room p{color:var(--g2);margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{background:var(--bg);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+.chips span.a{background:var(--blue);color:#fff}
+.steps{counter-reset:s;display:grid;gap:14px}
+.step{display:flex;gap:18px;align-items:center;background:#fff;border-radius:20px;padding:22px 24px;box-shadow:0 2px 12px rgba(0,0,0,.04);font-size:20px;font-weight:700}
+.step:before{counter-increment:s;content:counter(s);flex:none;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800}
+.note{margin-top:20px;background:#E8F3FF;color:#1B64DA;border-radius:16px;padding:18px 22px;font-weight:700}
+.info img{width:100%;height:auto;border-radius:24px;display:block;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.vals{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.vals span{background:#fff;border-radius:999px;padding:10px 18px;font-weight:700;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.end{background:var(--blue);color:#fff;text-align:center;padding:88px 0}
+.end h2{color:#fff}.end p{opacity:.9;font-size:18px}
+footer{text-align:center;color:var(--g);font-size:13px;padding:28px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:600px){section{padding:52px 0}.card{padding:24px}.hero{padding:64px 0 56px}.step{font-size:18px}}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<span class="tag">AI빌더스랩 · 동탄</span>
+<h1>제레미의<br><em>그록봇</em> 활용법</h1>
+<p class="sub">봇마다 일이 하나.<br>지시는 채팅으로, 결정은 제레미가.</p>
+</div></header>
+
+<section><div class="wrap">
+<h2 class="reveal">한 줄로 말하면</h2>
+<div class="card reveal"><p class="sum">일을 <b>잘게 나눠</b> 봇마다 하나씩 맡기고,<br>저는 채팅으로 <b>지시</b>하고 <b>결정</b>만 해요.</p></div>
+</div></section>
+
+<section><div class="wrap">
+<h2 class="reveal">봇 팀을 <em>이렇게</em> 꾸렸어요</h2>
+<p class="lead reveal">각자 맡은 일이 달라요. 필요한 봇을 불러서 시켜요.</p>
+<div class="grp reveal"><h3>실행 · 코딩</h3><p class="gs">만들고, 실행하고, 확인해요</p><div class="grid"><div class="bot reveal"><div class="bn">제이</div><div class="br">실행 파트너</div><p>최소 버전을 만들고, 실행·검증한 뒤 확장해요. 메인 비서예요.</p></div><div class="bot reveal"><div class="bn">카파시</div><div class="br">코딩 파트너</div><p>코딩과 바이브코딩을 같이 해요.</p></div><div class="bot reveal"><div class="bn">숏지니</div><div class="br">쇼츠 제작 프로그램 전용</div><p>Short지니 프로그램을 개선해요.</p></div><div class="bot reveal"><div class="bn">김Aside</div><div class="br">브라우저 작업 전용</div><p>Aside로 하는 브라우저 일을 맡아요.</p></div></div></div>
+<div class="grp reveal"><h3>4개 모델 비교</h3><p class="gs">같은 질문을 서로 다른 CLI로 물어요</p><div class="grid"><div class="bot reveal"><div class="bn">김클로</div><div class="br">Claude Code CLI</div><p>같은 질문에 Claude로 답해요.</p></div><div class="bot reveal"><div class="bn">김피티</div><div class="br">Codex CLI</div><p>같은 질문에 GPT로 답해요.</p></div><div class="bot reveal"><div class="bn">김젬민</div><div class="br">Gemini(Antigravity) CLI</div><p>같은 질문에 Gemini로 답해요.</p></div><div class="bot reveal"><div class="bn">김그록</div><div class="br">Grok CLI</div><p>같은 질문에 Grok으로 답해요.</p></div><div class="bot reveal"><div class="bn">김제브</div><div class="br">판단형 모델 Jev 파트너</div><p>고르기·점수·참거짓+확률. TypeSafe AI의 Jev를 같이 다뤄요.</p></div></div></div>
+<div class="grp reveal"><h3>콘텐츠 · 디자인</h3><p class="gs">만드는 일을 나눠 맡아요</p><div class="grid"><div class="bot reveal"><div class="bn">김모네</div><div class="br">디자인</div></div><div class="bot reveal"><div class="bn">김인포</div><div class="br">인포그래픽</div></div><div class="bot reveal"><div class="bn">키라쨩</div><div class="br">키라쨩 카드뉴스</div></div><div class="bot reveal"><div class="bn">김교안</div><div class="br">교안</div></div><div class="bot reveal"><div class="bn">김빌더</div><div class="br">당근모임 공지글</div></div><div class="bot reveal"><div class="bn">김후기</div><div class="br">후기</div></div><div class="bot reveal"><div class="bn">김숏드 · 김숏츠</div><div class="br">숏드라마</div></div><div class="bot reveal"><div class="bn">김@</div><div class="br">ADHD 콘텐츠</div></div></div></div>
+<div class="grp reveal"><h3>운영 · 기록</h3><p class="gs">점검하고, 게시하고, 정리해요</p><div class="grid"><div class="bot reveal"><div class="bn">지오</div><div class="br">SEO·AEO·GEO 점검</div></div><div class="bot reveal"><div class="bn">김옵시</div><div class="br">옵시디언 관리</div></div><div class="bot reveal"><div class="bn">김레포</div><div class="br">Report Hub 게시</div></div><div class="bot reveal"><div class="bn">김덤프</div><div class="br">브레인 덤프</div></div></div></div>
+<div class="grp reveal"><h3>생활</h3><p class="gs">일상과 배움을 챙겨요</p><div class="grid"><div class="bot reveal"><div class="bn">프라이데이</div><div class="br">구글 캘린더·할 일 비서</div></div><div class="bot reveal"><div class="bn">김타로</div><div class="br">데일리 타로</div></div><div class="bot reveal"><div class="bn">싱클레어</div><div class="br">독서 토론</div></div></div></div>
+</div></section>
+
+<section style="background:#fff"><div class="wrap">
+<h2 class="reveal">단체방에서 <em>같이</em> 일해요</h2>
+<p class="lead reveal">봇 여러 명을 한 방에 모아 협업시켜요.</p>
+<div class="card room reveal"><div class="ic">4</div><div><h4>#AI 단체방</h4><p>같은 질문을 4개 모델이 동시에 답해요. "짜장면 vs 짬뽕"을 물었더니 넷 다 짬뽕을 골랐던 적이 있어요.</p><div class="chips"><span>김클로</span><span>김피티</span><span>김젬민</span><span>김그록</span></div></div></div>
+<div class="card room reveal"><div class="ic">TF</div><div><h4>#숏지니 TF</h4><p>제품 개선 팀이에요. 숏지니가 구현하고, 김젬민이 조율하고, 김클로가 디자인 목업을, 김피티가 리뷰를 맡아요. 배포는 제레미가 승인해요.</p><div class="chips"><span class="a">숏지니 · 구현</span><span>김젬민 · 조율</span><span>김클로 · 디자인 목업</span><span>김피티 · 리뷰</span><span class="a">제레미 · 배포 승인</span></div></div></div>
+<div class="card room reveal"><div class="ic">TF</div><div><h4>#법인 TF</h4></div></div>
+<div class="card room reveal"><div class="ic">기획</div><div><h4>AI빌더스랩 상품 기획</h4></div></div>
+</div></section>
+
+<section><div class="wrap">
+<h2 class="reveal">일하는 원칙 <em>5단계</em></h2>
+<p class="lead reveal">봇을 쓰는 제 방식이에요.</p>
+<div class="steps">
+<div class="step reveal">AI에게 먼저 묻는다</div>
+<div class="step reveal">원리까지 판다</div>
+<div class="step reveal">결정은 제레미가</div>
+<div class="step reveal">작동하는 최소 버전부터</div>
+<div class="step reveal">최종 검토는 제레미</div>
+</div>
+<div class="note reveal">게시·발송·결제·삭제는 반드시 제레미 승인 후에만 해요.</div>
+<div class="card reveal" style="margin-top:20px"><b style="font-size:20px">루틴</b><p style="color:var(--g2);margin-top:6px">정해진 시간이나 이벤트에 자동으로 실행되는 저장된 지시예요. 반복되는 일에 써요.</p></div>
+</div></section>
+
+<section class="info" style="background:#fff"><div class="wrap">
+<h2 class="reveal">한 장으로 <em>보기</em></h2>
+<p class="lead reveal">제레미 → 봇 팀 → 결과</p>
+<img class="reveal" src="assets/grokbot-flow.png" alt="제레미가 채팅으로 지시하면 봇 팀이 일하고, 최종 검토는 제레미가 하는 흐름 인포그래픽" width="1672" height="941" loading="lazy">
+</div></section>
+
+<section class="end"><div class="wrap">
+<h2 class="reveal">핵심 가치</h2>
+<p class="reveal">제가 일하는 이유예요.</p>
+<div class="vals reveal" style="justify-content:center"><span style="color:var(--t)">디지털 홍익인간</span><span style="color:var(--t)">배움</span><span style="color:var(--t)">나눔</span><span style="color:var(--t)">성장</span></div>
+</div></section>
+<footer>제레미(이철민) · AI빌더스랩</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
